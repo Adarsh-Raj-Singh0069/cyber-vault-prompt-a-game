@@ -276,3 +276,5 @@ Database queries use parameterized statements, database credentials stay server-
 - Difficulty selection
 - Admin scoreboard
 - Persistent player profiles
+
+Cyber Vault Game Deployment
